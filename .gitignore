@@ -1,0 +1,78 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+backend/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+lms frontend/.env.local
+
+# Next.js build output
+.next/
+out/
+
+# Production build
+build/
+
+# Parcel
+.cache/
+
+# Misc
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Backend storage/uploads
+backend/storage/
+backend/**/*.sqlite
+backend/**/*.db
+
+# Frontend local files
+lms frontend/.next/
+lms frontend/.turbo/
+
+# IDE and editor directories
+.idea/
+*.iml
+
+# Temporary files
+tmp/
+temp/
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Optional npm cache directory
+.npm
+
+# Yarn Integrity file
+.yarn-integrity
+
+# pnpm store
+.pnpm-store/
+.pnpm-debug.log
+
+# Lock files if using alternative package managers
+package-lock.json
+
+# Certificates
+*.crt
+*.pem

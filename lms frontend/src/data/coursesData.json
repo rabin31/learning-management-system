@@ -1,0 +1,363 @@
+[
+    {
+      "id": 1,
+      "category": "Data Science",
+      "title": "Three.js Domination",
+      "description": "Master 3D graphics and animations with Three.js. Build stunning interactive experiences.",
+      "fullDescription": "Learn to create breathtaking 3D visualizations and interactive experiences using Three.js. This comprehensive course covers everything from basic scenes to advanced shader programming, particle systems, and performance optimization. You'll build real-world projects and learn industry best practices.",
+      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1500,
+      "originalPrice": 2000,
+      "discount": 25,
+      "limitedTime": true,
+      "rating": 4.8,
+      "students": 1234,
+      "duration": "12 weeks",
+      "level": "Intermediate",
+      "instructor": "Dr. Rajesh Kumar",
+      "modules": [
+        "Introduction to Three.js",
+        "Geometries and Materials",
+        "Lighting and Shadows",
+        "Animations and Physics",
+        "Advanced Shaders",
+        "Performance Optimization"
+      ],
+      "requirements": [
+        "Basic JavaScript knowledge",
+        "Understanding of HTML/CSS"
+      ],
+      "outcomes": [
+        "Build complex 3D scenes",
+        "Create interactive animations",
+        "Optimize performance",
+        "Deploy 3D web applications"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Programming",
+      "title": "Python Fundamentals",
+      "description": "Start your programming journey with Python. Learn basics to advanced concepts.",
+      "fullDescription": "A comprehensive introduction to Python programming covering fundamental concepts, data structures, object-oriented programming, and practical applications. Perfect for beginners with no prior coding experience.",
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1500,
+      "originalPrice": 2000,
+      "discount": 25,
+      "limitedTime": true,
+      "rating": 4.7,
+      "students": 2341,
+      "duration": "10 weeks",
+      "level": "Beginner",
+      "instructor": "Priya Sharma",
+      "modules": [
+        "Python Basics",
+        "Data Types and Variables",
+        "Control Flow",
+        "Functions and Modules",
+        "OOP Concepts",
+        "File Handling"
+      ],
+      "requirements": [
+        "No prior programming experience required"
+      ],
+      "outcomes": [
+        "Write efficient Python code",
+        "Build practical applications",
+        "Understand OOP principles",
+        "Work with files and APIs"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Data Science",
+      "title": "Machine Learning Masterclass",
+      "description": "Deep dive into ML algorithms, neural networks, and real-world applications.",
+      "fullDescription": "Comprehensive machine learning course covering supervised and unsupervised learning, neural networks, deep learning frameworks, and deployment strategies. Build production-ready ML models.",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 2500,
+      "originalPrice": 3500,
+      "discount": 29,
+      "limitedTime": true,
+      "rating": 4.9,
+      "students": 3456,
+      "duration": "16 weeks",
+      "level": "Advanced",
+      "instructor": "Dr. Amit Patel",
+      "modules": [
+        "ML Fundamentals",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Neural Networks",
+        "Deep Learning",
+        "Model Deployment"
+      ],
+      "requirements": [
+        "Python knowledge",
+        "Basic statistics",
+        "Linear algebra"
+      ],
+      "outcomes": [
+        "Build ML models",
+        "Deploy production systems",
+        "Optimize algorithms",
+        "Handle real-world data"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Cloud Computing",
+      "title": "AWS Cloud Architect",
+      "description": "Become an AWS expert. Learn to design and deploy scalable cloud solutions.",
+      "fullDescription": "Master Amazon Web Services from basics to advanced architecture. Learn to design, deploy, and manage scalable, highly available systems on AWS. Prepare for AWS certification.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 2000,
+      "originalPrice": 2800,
+      "discount": 29,
+      "limitedTime": false,
+      "rating": 4.6,
+      "students": 1876,
+      "duration": "14 weeks",
+      "level": "Intermediate",
+      "instructor": "Sanjay Gupta",
+      "modules": [
+        "AWS Fundamentals",
+        "EC2 and Networking",
+        "Storage Solutions",
+        "Database Services",
+        "Security and IAM",
+        "Architecture Best Practices"
+      ],
+      "requirements": [
+        "Basic networking knowledge",
+        "Understanding of Linux"
+      ],
+      "outcomes": [
+        "Design AWS architectures",
+        "Manage cloud infrastructure",
+        "Implement security best practices",
+        "Optimize costs"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Programming",
+      "title": "Full Stack JavaScript",
+      "description": "Build modern web applications with React, Node.js, and MongoDB.",
+      "fullDescription": "Complete full-stack development course covering frontend with React, backend with Node.js and Express, database management with MongoDB, and deployment strategies.",
+      "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1800,
+      "originalPrice": 2400,
+      "discount": 25,
+      "limitedTime": true,
+      "rating": 4.8,
+      "students": 2987,
+      "duration": "18 weeks",
+      "level": "Intermediate",
+      "instructor": "Neha Singh",
+      "modules": [
+        "React Fundamentals",
+        "State Management",
+        "Node.js and Express",
+        "MongoDB and Mongoose",
+        "Authentication",
+        "Deployment"
+      ],
+      "requirements": [
+        "JavaScript basics",
+        "HTML/CSS knowledge"
+      ],
+      "outcomes": [
+        "Build full-stack applications",
+        "Manage databases",
+        "Implement authentication",
+        "Deploy applications"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Cybersecurity",
+      "title": "Ethical Hacking & Penetration Testing",
+      "description": "Learn ethical hacking techniques and secure systems from cyber threats.",
+      "fullDescription": "Comprehensive ethical hacking course covering penetration testing, vulnerability assessment, network security, and defensive strategies. Learn to think like a hacker to protect systems.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 2200,
+      "originalPrice": 3000,
+      "discount": 27,
+      "limitedTime": true,
+      "rating": 4.7,
+      "students": 1654,
+      "duration": "15 weeks",
+      "level": "Advanced",
+      "instructor": "Vikram Malhotra",
+      "modules": [
+        "Security Fundamentals",
+        "Network Scanning",
+        "Vulnerability Assessment",
+        "Web Application Security",
+        "System Exploitation",
+        "Defense Strategies"
+      ],
+      "requirements": [
+        "Networking knowledge",
+        "Linux basics",
+        "Programming fundamentals"
+      ],
+      "outcomes": [
+        "Perform penetration tests",
+        "Identify vulnerabilities",
+        "Secure applications",
+        "Implement defense mechanisms"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Cloud Computing",
+      "title": "Docker & Kubernetes Mastery",
+      "description": "Master containerization and orchestration for modern DevOps.",
+      "fullDescription": "Learn containerization with Docker and orchestration with Kubernetes. Build, deploy, and manage containerized applications at scale with industry best practices.",
+      "image": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1900,
+      "originalPrice": 2500,
+      "discount": 24,
+      "limitedTime": false,
+      "rating": 4.9,
+      "students": 2123,
+      "duration": "12 weeks",
+      "level": "Intermediate",
+      "instructor": "Rahul Verma",
+      "modules": [
+        "Container Fundamentals",
+        "Docker Deep Dive",
+        "Kubernetes Architecture",
+        "Pod Management",
+        "Services and Networking",
+        "Production Deployment"
+      ],
+      "requirements": [
+        "Basic Linux",
+        "Cloud computing basics"
+      ],
+      "outcomes": [
+        "Build Docker images",
+        "Deploy on Kubernetes",
+        "Manage clusters",
+        "Implement CI/CD"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Data Science",
+      "title": "Data Analytics with Python",
+      "description": "Analyze data, create visualizations, and extract insights using Python.",
+      "fullDescription": "Learn data analysis with Python using pandas, NumPy, matplotlib, and seaborn. Master data cleaning, analysis, and visualization techniques for real-world datasets.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1600,
+      "originalPrice": 2100,
+      "discount": 24,
+      "limitedTime": true,
+      "rating": 4.6,
+      "students": 2789,
+      "duration": "11 weeks",
+      "level": "Beginner",
+      "instructor": "Anita Desai",
+      "modules": [
+        "NumPy Basics",
+        "Pandas DataFrames",
+        "Data Cleaning",
+        "Exploratory Analysis",
+        "Data Visualization",
+        "Statistical Analysis"
+      ],
+      "requirements": [
+        "Basic Python knowledge"
+      ],
+      "outcomes": [
+        "Clean and process data",
+        "Create visualizations",
+        "Perform statistical analysis",
+        "Extract insights"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Cybersecurity",
+      "title": "Network Security Essentials",
+      "description": "Protect networks from threats. Learn firewalls, VPNs, and security protocols.",
+      "fullDescription": "Comprehensive network security course covering protocols, firewalls, intrusion detection, VPNs, and network defense strategies. Learn to secure enterprise networks.",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 1700,
+      "originalPrice": 2300,
+      "discount": 26,
+      "limitedTime": false,
+      "rating": 4.5,
+      "students": 1432,
+      "duration": "13 weeks",
+      "level": "Intermediate",
+      "instructor": "Suresh Reddy",
+      "modules": [
+        "Network Fundamentals",
+        "Security Protocols",
+        "Firewall Configuration",
+        "IDS/IPS Systems",
+        "VPN Technologies",
+        "Incident Response"
+      ],
+      "requirements": [
+        "Networking basics",
+        "TCP/IP knowledge"
+      ],
+      "outcomes": [
+        "Secure networks",
+        "Configure firewalls",
+        "Detect intrusions",
+        "Respond to incidents"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Programming",
+      "title": "Advanced Java Programming",
+      "description": "Master Java for enterprise applications. Learn Spring Boot and microservices.",
+      "fullDescription": "Advanced Java course covering Spring Framework, Spring Boot, microservices architecture, and enterprise application development. Build scalable, production-ready applications.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop",
+      "languages": ["Hindi", "English"],
+      "price": 2100,
+      "originalPrice": 2800,
+      "discount": 25,
+      "limitedTime": true,
+      "rating": 4.8,
+      "students": 1998,
+      "duration": "16 weeks",
+      "level": "Advanced",
+      "instructor": "Karan Mehta",
+      "modules": [
+        "Advanced Java Concepts",
+        "Spring Framework",
+        "Spring Boot",
+        "Microservices",
+        "REST APIs",
+        "Testing and Deployment"
+      ],
+      "requirements": [
+        "Java fundamentals",
+        "OOP knowledge",
+        "Database basics"
+      ],
+      "outcomes": [
+        "Build enterprise applications",
+        "Design microservices",
+        "Create REST APIs",
+        "Deploy Java applications"
+      ]
+    }
+  ]

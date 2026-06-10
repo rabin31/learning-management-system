@@ -1,0 +1,148 @@
+{
+    "categories": [
+      {
+        "id": "development",
+        "name": "Development",
+        "path": "/categories/development",
+        "subcategories": [
+          {
+            "name": "Web Development",
+            "topics": [
+              { "name": "Web Development", "path": "/courses/web-development" },
+              { "name": "Mastering Web Application Development", "path": "/courses/web-app-development" },
+              { "name": "JavaScript", "path": "/courses/javascript" },
+              { "name": "React", "path": "/courses/react" },
+              { "name": "Node.js", "path": "/courses/nodejs" },
+              { "name": "HTML & CSS", "path": "/courses/html-css" }
+            ]
+          },
+          {
+            "name": "Mobile Development",
+            "topics": [
+              { "name": "Mobile Application Development", "path": "/courses/mobile-development" },
+              { "name": "React Native Training", "path": "/courses/react-native" },
+              { "name": "iOS Training", "path": "/courses/ios" },
+              { "name": "Android Training", "path": "/courses/android" },
+              { "name": "Flutter Training", "path": "/courses/flutter" }
+            ]
+          },
+          {
+            "name": "Game Development",
+            "topics": [
+              { "name": "Game Development", "path": "/courses/game-development" },
+              { "name": "Unity", "path": "/courses/unity" },
+              { "name": "Unreal Engine", "path": "/courses/unreal-engine" },
+              { "name": "Mobile Game Development", "path": "/courses/mobile-games" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cloud-it",
+        "name": "Cloud & IT",
+        "path": "/categories/cloud-it",
+        "subcategories": [
+          {
+            "name": "Cloud Computing",
+            "topics": [
+              { "name": "Cloud Computing", "path": "/courses/cloud-computing" },
+              { "name": "AWS Fundamentals", "path": "/courses/aws" },
+              { "name": "Microsoft Azure", "path": "/courses/azure" },
+              { "name": "Google Cloud", "path": "/courses/google-cloud" },
+              { "name": "DevOps", "path": "/courses/devops" }
+            ]
+          },
+          {
+            "name": "IT & Systems",
+            "topics": [
+              { "name": "System Administration", "path": "/courses/system-admin" },
+              { "name": "Networking", "path": "/courses/networking" },
+              { "name": "Cybersecurity", "path": "/courses/cybersecurity" },
+              { "name": "Linux Administration", "path": "/courses/linux" }
+            ]
+          },
+          {
+            "name": "Databases",
+            "topics": [
+              { "name": "Databases", "path": "/courses/databases" },
+              { "name": "SQL", "path": "/courses/sql" },
+              { "name": "MongoDB", "path": "/courses/mongodb" },
+              { "name": "MySQL", "path": "/courses/mysql" },
+              { "name": "PostgreSQL", "path": "/courses/postgresql" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-data",
+        "name": "AI & Data Science",
+        "path": "/categories/ai-data",
+        "subcategories": [
+          {
+            "name": "AI & Machine Learning",
+            "topics": [
+              { "name": "AI & Data Science", "path": "/courses/ai-data-science" },
+              { "name": "Machine Learning", "path": "/courses/machine-learning" },
+              { "name": "Deep Learning", "path": "/courses/deep-learning" },
+              { "name": "Computer Vision", "path": "/courses/computer-vision" },
+              { "name": "Natural Language Processing", "path": "/courses/nlp" }
+            ]
+          },
+          {
+            "name": "Prompt Engineering & AI",
+            "topics": [
+              { "name": "Prompt Engineering & Generative AI", "path": "/courses/prompt-engineering" },
+              { "name": "ChatGPT", "path": "/courses/chatgpt" },
+              { "name": "AI Tools", "path": "/courses/ai-tools" },
+              { "name": "AI for Business", "path": "/courses/ai-business" }
+            ]
+          },
+          {
+            "name": "Data Analytics",
+            "topics": [
+              { "name": "Data Analysis", "path": "/courses/data-analysis" },
+              { "name": "Data Visualization", "path": "/courses/data-visualization" },
+              { "name": "Power BI", "path": "/courses/power-bi" },
+              { "name": "Tableau", "path": "/courses/tableau" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quality-design",
+        "name": "Quality & Design",
+        "path": "/categories/quality-design",
+        "subcategories": [
+          {
+            "name": "Quality Assurance",
+            "topics": [
+              { "name": "Quality Assurance", "path": "/courses/quality-assurance" },
+              { "name": "Software Testing", "path": "/courses/software-testing" },
+              { "name": "Automation Testing", "path": "/courses/automation-testing" },
+              { "name": "Selenium", "path": "/courses/selenium" },
+              { "name": "QA Fundamentals", "path": "/courses/qa-fundamentals" }
+            ]
+          },
+          {
+            "name": "UI/UX Design",
+            "topics": [
+              { "name": "UI/UX Design Training", "path": "/courses/ui-ux-design" },
+              { "name": "Figma", "path": "/courses/figma" },
+              { "name": "Adobe XD", "path": "/courses/adobe-xd" },
+              { "name": "Web Design", "path": "/courses/web-design" },
+              { "name": "Mobile App Design", "path": "/courses/mobile-app-design" }
+            ]
+          },
+          {
+            "name": "Resources",
+            "topics": [
+              { "name": "Who are we?", "path": "/about" },
+              { "name": "Gallery", "path": "/gallery" },
+              { "name": "Blog", "path": "/blog" },
+              { "name": "Contact", "path": "/contact" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
